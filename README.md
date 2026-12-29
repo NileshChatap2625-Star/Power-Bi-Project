@@ -1,3 +1,4 @@
+<img width="1232" height="671" alt="Screenshot 2026-12-29 195547" src="https://github.com/user-attachments/assets/63dc18a5-44a5-4e7e-8038-7da7fb7cc07c" />
 # 🏏 MS Dhoni Career Statistics Dashboard
 
 ## 📌 Project Overview
